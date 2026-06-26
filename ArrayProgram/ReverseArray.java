@@ -13,7 +13,7 @@ public class ReverseArray {
         start++;  // Move start pointer one step forward
 	    end--;      // Move end pointer one step backward
 	      }
-	        System.out.print("Reversed Array: ");    // Print reversed array
+	         System.out.print("Reversed Array: ");    // Print reversed array
 	        
 	        // For-Each loop starts
 	        // 'num' variable will store each element of the array one by one
